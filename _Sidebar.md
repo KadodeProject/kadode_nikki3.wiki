@@ -7,8 +7,8 @@
   * [インフラ](https://github.com/Usuyuki/kadode_nikki3/wiki/40_%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9)
 * [開発環境構築](https://github.com/Usuyuki/kadode_nikki3/wiki/50_%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
 * [デザイン](https://github.com/Usuyuki/kadode_nikki3/wiki/60_%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3)
-* [セキュリティ]https://github.com/Usuyuki/kadode_nikki3/wiki/70_%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3)
-* [UML]((https://github.com/Usuyuki/kadode_nikki3/wiki/80_%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9)
+* [UML](https://github.com/Usuyuki/kadode_nikki3/wiki/70_UML)
+* [セキュリティ](https://github.com/Usuyuki/kadode_nikki3/wiki/80_%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3)
 * [ライセンス](https://github.com/Usuyuki/kadode_nikki3/wiki/80_%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9)
 * [アーカイブ](https://github.com/Usuyuki/kadode_nikki3/wiki/99_%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96)
 
