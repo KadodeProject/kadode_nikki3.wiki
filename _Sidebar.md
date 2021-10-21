@@ -1,6 +1,6 @@
 * [ホーム](https://github.com/Usuyuki/kadode_nikki3/wiki)
 * [開発中に見るページ](https://github.com/Usuyuki/kadode_nikki3/wiki/00_%E9%96%8B%E7%99%BA%E4%B8%AD%E3%81%AB%E8%A6%8B%E3%82%8B%E3%83%9A%E3%83%BC%E3%82%B8)
-*[分野別]
+* [分野別]
   * [バックエンド(PHP)](https://github.com/Usuyuki/kadode_nikki3/wiki/10_%E3%83%90%E3%83%83%E3%82%AF%E3%82%A8%E3%83%B3%E3%83%89(PHP))
   * [バックエンド自然言語処理(py)](https://github.com/Usuyuki/kadode_nikki3/wiki/20_%E3%83%90%E3%83%83%E3%82%AF%E3%82%A8%E3%83%B3%E3%83%89%E8%87%AA%E7%84%B6%E8%A8%80%E8%AA%9E%E5%87%A6%E7%90%86(py))
   * [フロントエンド](https://github.com/Usuyuki/kadode_nikki3/wiki/3_%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%83%89)
