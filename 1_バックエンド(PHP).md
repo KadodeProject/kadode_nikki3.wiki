@@ -25,3 +25,11 @@ https://biz.addisteria.com/laravel_jetstream_customize/#toc6
 kadode_nikki3\backend\app\Console\Kernel.php
 
 にて。
+
+
+# 利用可能な追加artisanコマンド
+
+GCP Gooogle Cloud Storageへ最新のDBダンプを送る(DBダンプは別途コマンド必要)
+```
+php artisan kadode:gcsBackup
+```
