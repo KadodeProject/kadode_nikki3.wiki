@@ -1,0 +1,1 @@
+[かどで日記への直リンク](https://kadodenikki3.usuyuki.net/)
