@@ -1,3 +1,4 @@
+* [ホーム](https://github.com/Usuyuki/kadode_nikki3/wiki)
 * [開発中に見るページ](https://github.com/Usuyuki/kadode_nikki3/wiki/00_%E9%96%8B%E7%99%BA%E4%B8%AD%E3%81%AB%E8%A6%8B%E3%82%8B%E3%83%9A%E3%83%BC%E3%82%B8)
 * 分野別
   * [バックエンド(PHP)](https://github.com/Usuyuki/kadode_nikki3/wiki/10_%E3%83%90%E3%83%83%E3%82%AF%E3%82%A8%E3%83%B3%E3%83%89(PHP))
