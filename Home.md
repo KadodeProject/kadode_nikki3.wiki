@@ -65,9 +65,4 @@ cron無くてもローカルは支障ないが、laravel cronでローカルテ�
 ### default-mysql-client
 Laravel-backupでデータベースのダンプをする際に必要
 
-### default-jre
-Javaを使ったライブラリがあるため
-
-### libmysql-java
-JavaでMySQLをつなぐ
 
