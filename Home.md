@@ -37,3 +37,37 @@ Wikiといえるほどのものではありません。
 -   GiNZA 固有表現抽出ラベル体系、訓練コーパスなど:GiNZA(https://megagonlabs.github.io/ginza/)に一部固有表現抽出ラベルを追加
 -   コサイン類似度計算:GiNZAv5
 -   DB バックアップ:Laravel-backup,GCP Google Cloud Storage
+
+
+
+## ローカル開発環境のdockerに入れてるソフト
+
+### htop
+
+タスクマネージャー的なもの。強化版 top
+
+### vim
+
+そのままだとbashからファイル編集できないため
+
+### python3-pip
+python3実行環境とpip使うため
+
+GiNZAなどはdockerで自動インストールされます
+
+### libmariadb-dev
+PythonでのDB周りの操作のため
+
+
+### cron
+cron無くてもローカルは支障ないが、laravel cronでローカルテストしたいため導入
+
+### default-mysql-client
+Laravel-backupでデータベースのダンプをする際に必要
+
+### default-jre
+Javaを使ったライブラリがあるため
+
+### libmysql-java
+JavaでMySQLをつなぐ
+
