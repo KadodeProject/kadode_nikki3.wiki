@@ -29,7 +29,7 @@ kadode_nikki3\backend\app\Console\Kernel.php
 
 # 利用可能な追加artisanコマンド
 
-GCP Gooogle Cloud Storageへ最新のDBダンプを送る(DBダンプは別途コマンド必要)
+GCP Gooogle Cloud Storageへ最新のDBダンプを送る(DBダンプは(php artisan backup:run --only-db))
 ```
 php artisan kadode:gcsBackup
 ```
