@@ -11,7 +11,7 @@ Wikiといえるほどのものではありません。
 -   Docker さえあればローカル開発可能
 -   本番のエラーを Slack 通知
 -   GitHub 自動デプロイ
--   DB の自動バックアップ＆別サーバーへ送信
+-   DB の自動バックアップ＆GCP Google Cloud Storageへ送信
 
 
 # 技術スタック
