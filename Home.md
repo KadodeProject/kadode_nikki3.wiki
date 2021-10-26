@@ -19,7 +19,7 @@ Wikiといえるほどのものではありません。
 -   ローカル開発:Docker
 -   コード管理:GitHub
 -   タスク管理:Asana+Instagantt+Notion
--   UMl 作成:Diagrams
+-   UML 作成:Diagrams,SchemaSpy
 -   デザイン作成:Figma+MSPowerPoint
 -   バックエンドフレームワーク:Laravel
 -   バックエンド認証:Laravel Jetstream Livewire
