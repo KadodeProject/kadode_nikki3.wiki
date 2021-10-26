@@ -1,5 +1,5 @@
 # ER図
-ローカル開発環境ではschemaspyで確認できます
+ローカル開発環境ではSchemaSpyで確認できます
 ```
 docker-compose logs schemaspy
 ```
