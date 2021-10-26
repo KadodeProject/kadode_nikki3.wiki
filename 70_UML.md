@@ -1,5 +1,4 @@
 # ER図
-こうしｎ
 
 
 ![kadodeDB_20211026](https://user-images.githubusercontent.com/63891531/138820634-7ac101c3-1802-4b37-b32d-6a78d61e9c70.png)
