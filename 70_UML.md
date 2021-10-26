@@ -1,13 +1,14 @@
 # ER図
-ローカル開発環境ではSchemaSpyで確認できます
+こうしｎ
 
 
-http://localhost:8080/
+![kadodeDB_20211026](https://user-images.githubusercontent.com/63891531/138820634-7ac101c3-1802-4b37-b32d-6a78d61e9c70.png)
 
-
-![kadodeDB_20211024](https://user-images.githubusercontent.com/63891531/138586737-983fdbf1-1ca1-4e6e-b829-ae64da20f747.png)
 
 # SchemaSpyコマンド
+ローカル開発環境ではSchemaSpyで確認できます
+
+http://localhost:8080/
 
 ログ確認
 ```
