@@ -10,7 +10,7 @@
 * [デザイン](https://github.com/Usuyuki/kadode_nikki3/wiki/60_%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3)
 * [UML](https://github.com/Usuyuki/kadode_nikki3/wiki/70_UML)
 * [セキュリティ](https://github.com/Usuyuki/kadode_nikki3/wiki/80_%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3)
-* [ライセンス](https://github.com/Usuyuki/kadode_nikki3/wiki/80_%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9)
+* [ライセンス](https://github.com/Usuyuki/kadode_nikki3/wiki/90_%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9)
 * [よくあるご質問(仮)](https://github.com/Usuyuki/kadode_nikki3/wiki/98_%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E3%81%94%E8%B3%AA%E5%95%8F)
 * [アーカイブ](https://github.com/Usuyuki/kadode_nikki3/wiki/99_%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96)
 
