@@ -36,6 +36,8 @@ Wikiといえるほどのものではありません。
 -   固有表現抽出(Named Entity Recognition; NER):GiNZAv5
 -   GiNZA 固有表現抽出ラベル体系、訓練コーパスなど:GiNZA(https://megagonlabs.github.io/ginza/)に一部固有表現抽出ラベルを追加
 -   コサイン類似度計算:GiNZAv5
+-   固有表現ルール:関根の拡張
+-   感情極性辞書:日本語評価極性辞書（用言編）ver.1.0,日本語評価極性辞書（名詞編）ver.1.0 東北大学 乾・鈴木研究室
 -   DB バックアップ:Laravel-backup,GCP Google Cloud Storage
 
 
