@@ -16,3 +16,10 @@
 * [アーカイブ](https://github.com/Usuyuki/kadode_nikki3/wiki/99_%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96)
 
 [かどで日記への直リンク](https://kadodenikki3.usuyuki.net/)
+
+## 感情極性辞書
+日本語評価極性辞書（用言編）ver.1.0,日本語評価極性辞書（名詞編）ver.1.0
+
+東北大学 乾・鈴木研究室
+
+https://www.cl.ecei.tohoku.ac.jp/Open_Resources-Japanese_Sentiment_Polarity_Dictionary.html
