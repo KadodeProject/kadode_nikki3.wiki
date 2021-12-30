@@ -33,3 +33,7 @@ GCP Gooogle Cloud Storageへ最新のDBダンプを送る(DBダンプは(php art
 ```
 php artisan kadode:gcsBackup
 ```
+かどで日記のユーザーランク審査を行う
+```
+php artisan user:judgeUser_rank
+```
