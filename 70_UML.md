@@ -2,7 +2,7 @@
 
 
 
-![kadodeDB_2021229](https://user-images.githubusercontent.com/63891531/147677139-ef2ee48a-630a-4415-b678-af417f0adf9f.png)
+![kadodeDB_20220122](https://user-images.githubusercontent.com/63891531/150626431-879fd56f-d786-40e1-8472-3a6978d35c5c.png)
 
 # SchemaSpyコマンド
 ローカル開発環境ではSchemaSpyで確認できます
